@@ -1,0 +1,5 @@
+design_sample/linux/** linguist-generated
+design_sample/windows/** linguist-generated
+design_sample/macos/** linguist-generated
+design_sample/ios/Runner/** linguist-generated=false
+**/GeneratedPluginRegistrant.* linguist-generated
